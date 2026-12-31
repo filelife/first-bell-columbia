@@ -1,0 +1,20 @@
+# Keep the published tree limited to the current release.
+/*
+!/.gitignore
+!/.github/
+!/.github/README.md
+!/build.py
+!/build_pages.py
+!/package.json
+!/src/
+!/docs/
+!/手机扫码畅玩.command
+/src/originals/
+/src/assets/ash.png
+/src/assets/oak.png
+/src/assets/pavement_02*
+/src/models/clipped-hedge-straight.glb
+.DS_Store
+__pycache__/
+*.pyc
+.env*
